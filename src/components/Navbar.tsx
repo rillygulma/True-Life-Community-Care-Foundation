@@ -7,6 +7,7 @@ import { useState } from "react";
 
 const links = [
   ["About", "/about"],
+  ["Our Team", "/team"],
   ["Programs", "/programs"],
   ["Projects", "/projects"],
   ["Campaigns", "/campaigns"],

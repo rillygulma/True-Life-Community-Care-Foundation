@@ -12,14 +12,15 @@ export default function Footer() {
             Care • Empower • Inspire • Transform. A community-focused foundation committed to building healthier, stronger and more empowered communities.
           </p>
           <div className="mt-6 flex gap-3">
-            <a href="#" aria-label="Facebook" className="rounded-full bg-white/10 p-2.5 hover:bg-white/20"><Facebook size={17}/></a>
-            <a href="#" aria-label="Instagram" className="rounded-full bg-white/10 p-2.5 hover:bg-white/20"><Instagram size={17}/></a>
+            <a href="https://web.facebook.com/people/True-life-community-foundation/61590215447622/" aria-label="Facebook" className="rounded-full bg-white/10 p-2.5 hover:bg-white/20"><Facebook size={17}/></a>
+            <a href="https://www.instagram.com/truelifecommunityfoundation?igsh=MThiMmFmMHEweHQwaw==&igsi=MThiMmFmMHEweHQwaw==" aria-label="Instagram" className="rounded-full bg-white/10 p-2.5 hover:bg-white/20"><Instagram size={17}/></a>
           </div>
         </div>
         <div>
           <h3 className="mb-4 font-bold">Explore</h3>
           <div className="space-y-3 text-sm text-green-100/75">
             <Link className="block hover:text-white" href="/about">About Us</Link>
+            <Link className="block hover:text-white" href="/team">Our Team</Link>
             <Link className="block hover:text-white" href="/programs">Programs</Link>
             <Link className="block hover:text-white" href="/projects">Projects</Link>
             <Link className="block hover:text-white" href="/campaigns">Campaigns</Link>
